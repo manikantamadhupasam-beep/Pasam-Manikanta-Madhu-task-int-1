@@ -1,0 +1,61 @@
+{'model': 'Dummy baseline', 'cv_average_precision': np.float64(0.02), 'cv_ap_std': np.float64(0.0), 'cv_roc_auc': np.float64(0.5)}
+{'model': 'Weighted logistic regression', 'cv_average_precision': np.float64(0.09613745278227104), 'cv_ap_std': np.float64(0.018448731089827714), 'cv_roc_auc': np.float64(0.8666950113378686)}
+{'model': 'SMOTE logistic regression', 'cv_average_precision': np.float64(0.14583625739447237), 'cv_ap_std': np.float64(0.027869325164259034), 'cv_roc_auc': np.float64(0.8577876984126984)}
+{'model': 'Undersampled random forest', 'cv_average_precision': np.float64(0.30984464533898504), 'cv_ap_std': np.float64(0.04538591669886651), 'cv_roc_auc': np.float64(0.9037981859410431)}
+{
+  "source": "data/demo_creditcard.csv",
+  "demo": true,
+  "cleaning": {
+    "raw": 10006,
+    "invalid": 1,
+    "conflicting_rows": 0,
+    "duplicates": 5,
+    "cleaned": 10000
+  },
+  "fraud_count": 200,
+  "fraud_rate": 0.02,
+  "train": 6000,
+  "validation": 2000,
+  "test": 2000,
+  "test_fraud": 40,
+  "selected_model": "Undersampled random forest",
+  "fn_cost": 25,
+  "fp_cost": 1,
+  "default": {
+    "threshold": 0.5,
+    "accuracy": 0.9635,
+    "precision": 0.28,
+    "recall": 0.525,
+    "f1": 0.3652173913043478,
+    "average_precision": 0.42076497447447175,
+    "pr_auc_trapezoidal": 0.4157003168661695,
+    "roc_auc": 0.9415306122448981,
+    "tn": 1906,
+    "fp": 54,
+    "fn": 19,
+    "tp": 21,
+    "cost": 529.0
+  },
+  "tuned": {
+    "threshold": 0.3232016941391941,
+    "accuracy": 0.8865,
+    "precision": 0.12449799196787148,
+    "recall": 0.775,
+    "f1": 0.21453287197231835,
+    "average_precision": 0.42076497447447175,
+    "pr_auc_trapezoidal": 0.4157003168661695,
+    "roc_auc": 0.9415306122448981,
+    "tn": 1742,
+    "fp": 218,
+    "fn": 9,
+    "tp": 31,
+    "cost": 443.0
+  },
+  "always_legitimate": {
+    "tn": 1960,
+    "fp": 0,
+    "fn": 40,
+    "tp": 0,
+    "cost": 1000.0
+  }
+}

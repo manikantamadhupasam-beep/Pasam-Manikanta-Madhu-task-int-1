@@ -1,0 +1,6 @@
+Source: data/demo_creditcard.csv
+Selected by training CV average precision: Undersampled random forest
+Test AP: 0.4208; ROC AUC: 0.9415.
+Validation threshold: 0.323202.
+Test costs (default/tuned): 529.0/443.0 illustrative units.
+Scores are not calibrated probabilities. Random stratified splits cannot establish future-time performance.

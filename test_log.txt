@@ -1,0 +1,17 @@
+test_clean (test_project.TestProject.test_clean) ... ok
+test_cost (test_project.TestProject.test_cost) ... ok
+test_features (test_project.TestProject.test_features) ... ok
+test_invalid_cost (test_project.TestProject.test_invalid_cost) ... ok
+test_invalid_feature (test_project.TestProject.test_invalid_feature) ... ok
+test_invalid_labels (test_project.TestProject.test_invalid_labels) ... ok
+test_invalid_prediction (test_project.TestProject.test_invalid_prediction) ... ok
+test_missing_column (test_project.TestProject.test_missing_column) ... ok
+test_samplers (test_project.TestProject.test_samplers) ... ok
+test_saved_prediction (test_project.TestProject.test_saved_prediction) ... ok
+test_threshold (test_project.TestProject.test_threshold) ... ok
+test_threshold_ties (test_project.TestProject.test_threshold_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.197s
+
+OK
